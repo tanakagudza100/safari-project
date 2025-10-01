@@ -1,0 +1,539 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+/* ===== WILDERNESS CUSTOM COLORS ===== */
+:root {
+  --wilderness-green-50: #f0f7e8;
+  --wilderness-green-100: #ddecc4;
+  --wilderness-green-200: #c7e09c;
+  --wilderness-green-300: #b0d374;
+  --wilderness-green-400: #9cc856;
+  --wilderness-green-500: #7ba05b;
+  --wilderness-green-600: #4a7c23;
+  --wilderness-green-700: #2d5016;
+  --wilderness-green-800: #1e3b0f;
+  --wilderness-green-900: #0f1d08;
+  
+  --wilderness-sand-50: #fdf6f0;
+  --wilderness-sand-100: #f7e6d3;
+  --wilderness-sand-200: #f0d5b5;
+  --wilderness-sand-300: #e8c497;
+  --wilderness-sand-400: #deb887;
+  --wilderness-sand-500: #cd853f;
+  --wilderness-sand-600: #8b4513;
+  --wilderness-sand-700: #723a0f;
+  --wilderness-sand-800: #592e0c;
+  --wilderness-sand-900: #401708;
+  
+  --wilderness-charcoal-50: #f9fafb;
+  --wilderness-charcoal-100: #f3f4f6;
+  --wilderness-charcoal-200: #e5e7eb;
+  --wilderness-charcoal-300: #d1d5db;
+  --wilderness-charcoal-400: #9ca3af;
+  --wilderness-charcoal-500: #6b7280;
+  --wilderness-charcoal-600: #4b5563;
+  --wilderness-charcoal-700: #374151;
+  --wilderness-charcoal-800: #1f2937;
+  --wilderness-charcoal-900: #111827;
+  
+  --wilderness-cream-50: #fffbf0;
+  --wilderness-cream-100: #fef3c7;
+  --wilderness-cream-200: #fde68a;
+  --wilderness-cream-300: #fcd34d;
+  --wilderness-cream-400: #fbbf24;
+  --wilderness-cream-500: #daa520;
+  --wilderness-cream-600: #d97706;
+  --wilderness-cream-700: #b45309;
+  --wilderness-cream-800: #92400e;
+  --wilderness-cream-900: #78350f;
+}
+
+/* ===== UTILITY CLASSES FOR COLORS ===== */
+.bg-wilderness-green-50 { background-color: var(--wilderness-green-50); }
+.bg-wilderness-green-100 { background-color: var(--wilderness-green-100); }
+.bg-wilderness-green-200 { background-color: var(--wilderness-green-200); }
+.bg-wilderness-green-300 { background-color: var(--wilderness-green-300); }
+.bg-wilderness-green-400 { background-color: var(--wilderness-green-400); }
+.bg-wilderness-green-500 { background-color: var(--wilderness-green-500); }
+.bg-wilderness-green-600 { background-color: var(--wilderness-green-600); }
+.bg-wilderness-green-700 { background-color: var(--wilderness-green-700); }
+.bg-wilderness-green-800 { background-color: var(--wilderness-green-800); }
+.bg-wilderness-green-900 { background-color: var(--wilderness-green-900); }
+
+.bg-wilderness-sand-50 { background-color: var(--wilderness-sand-50); }
+.bg-wilderness-sand-100 { background-color: var(--wilderness-sand-100); }
+.bg-wilderness-sand-200 { background-color: var(--wilderness-sand-200); }
+.bg-wilderness-sand-300 { background-color: var(--wilderness-sand-300); }
+.bg-wilderness-sand-400 { background-color: var(--wilderness-sand-400); }
+.bg-wilderness-sand-500 { background-color: var(--wilderness-sand-500); }
+.bg-wilderness-sand-600 { background-color: var(--wilderness-sand-600); }
+.bg-wilderness-sand-700 { background-color: var(--wilderness-sand-700); }
+.bg-wilderness-sand-800 { background-color: var(--wilderness-sand-800); }
+.bg-wilderness-sand-900 { background-color: var(--wilderness-sand-900); }
+
+.bg-wilderness-charcoal-50 { background-color: var(--wilderness-charcoal-50); }
+.bg-wilderness-charcoal-100 { background-color: var(--wilderness-charcoal-100); }
+.bg-wilderness-charcoal-200 { background-color: var(--wilderness-charcoal-200); }
+.bg-wilderness-charcoal-300 { background-color: var(--wilderness-charcoal-300); }
+.bg-wilderness-charcoal-400 { background-color: var(--wilderness-charcoal-400); }
+.bg-wilderness-charcoal-500 { background-color: var(--wilderness-charcoal-500); }
+.bg-wilderness-charcoal-600 { background-color: var(--wilderness-charcoal-600); }
+.bg-wilderness-charcoal-700 { background-color: var(--wilderness-charcoal-700); }
+.bg-wilderness-charcoal-800 { background-color: var(--wilderness-charcoal-800); }
+.bg-wilderness-charcoal-900 { background-color: var(--wilderness-charcoal-900); }
+
+.bg-wilderness-cream-50 { background-color: var(--wilderness-cream-50); }
+.bg-wilderness-cream-100 { background-color: var(--wilderness-cream-100); }
+.bg-wilderness-cream-200 { background-color: var(--wilderness-cream-200); }
+.bg-wilderness-cream-300 { background-color: var(--wilderness-cream-300); }
+.bg-wilderness-cream-400 { background-color: var(--wilderness-cream-400); }
+.bg-wilderness-cream-500 { background-color: var(--wilderness-cream-500); }
+.bg-wilderness-cream-600 { background-color: var(--wilderness-cream-600); }
+.bg-wilderness-cream-700 { background-color: var(--wilderness-cream-700); }
+.bg-wilderness-cream-800 { background-color: var(--wilderness-cream-800); }
+.bg-wilderness-cream-900 { background-color: var(--wilderness-cream-900); }
+
+.text-wilderness-green-50 { color: var(--wilderness-green-50); }
+.text-wilderness-green-100 { color: var(--wilderness-green-100); }
+.text-wilderness-green-200 { color: var(--wilderness-green-200); }
+.text-wilderness-green-300 { color: var(--wilderness-green-300); }
+.text-wilderness-green-400 { color: var(--wilderness-green-400); }
+.text-wilderness-green-500 { color: var(--wilderness-green-500); }
+.text-wilderness-green-600 { color: var(--wilderness-green-600); }
+.text-wilderness-green-700 { color: var(--wilderness-green-700); }
+.text-wilderness-green-800 { color: var(--wilderness-green-800); }
+.text-wilderness-green-900 { color: var(--wilderness-green-900); }
+
+.text-wilderness-sand-50 { color: var(--wilderness-sand-50); }
+.text-wilderness-sand-100 { color: var(--wilderness-sand-100); }
+.text-wilderness-sand-200 { color: var(--wilderness-sand-200); }
+.text-wilderness-sand-300 { color: var(--wilderness-sand-300); }
+.text-wilderness-sand-400 { color: var(--wilderness-sand-400); }
+.text-wilderness-sand-500 { color: var(--wilderness-sand-500); }
+.text-wilderness-sand-600 { color: var(--wilderness-sand-600); }
+.text-wilderness-sand-700 { color: var(--wilderness-sand-700); }
+.text-wilderness-sand-800 { color: var(--wilderness-sand-800); }
+.text-wilderness-sand-900 { color: var(--wilderness-sand-900); }
+
+.text-wilderness-charcoal-50 { color: var(--wilderness-charcoal-50); }
+.text-wilderness-charcoal-100 { color: var(--wilderness-charcoal-100); }
+.text-wilderness-charcoal-200 { color: var(--wilderness-charcoal-200); }
+.text-wilderness-charcoal-300 { color: var(--wilderness-charcoal-300); }
+.text-wilderness-charcoal-400 { color: var(--wilderness-charcoal-400); }
+.text-wilderness-charcoal-500 { color: var(--wilderness-charcoal-500); }
+.text-wilderness-charcoal-600 { color: var(--wilderness-charcoal-600); }
+.text-wilderness-charcoal-700 { color: var(--wilderness-charcoal-700); }
+.text-wilderness-charcoal-800 { color: var(--wilderness-charcoal-800); }
+.text-wilderness-charcoal-900 { color: var(--wilderness-charcoal-900); }
+
+.text-wilderness-cream-50 { color: var(--wilderness-cream-50); }
+.text-wilderness-cream-100 { color: var(--wilderness-cream-100); }
+.text-wilderness-cream-200 { color: var(--wilderness-cream-200); }
+.text-wilderness-cream-300 { color: var(--wilderness-cream-300); }
+.text-wilderness-cream-400 { color: var(--wilderness-cream-400); }
+.text-wilderness-cream-500 { color: var(--wilderness-cream-500); }
+.text-wilderness-cream-600 { color: var(--wilderness-cream-600); }
+.text-wilderness-cream-700 { color: var(--wilderness-cream-700); }
+.text-wilderness-cream-800 { color: var(--wilderness-cream-800); }
+.text-wilderness-cream-900 { color: var(--wilderness-cream-900); }
+
+.border-wilderness-green-50 { border-color: var(--wilderness-green-50); }
+.border-wilderness-green-100 { border-color: var(--wilderness-green-100); }
+.border-wilderness-green-200 { border-color: var(--wilderness-green-200); }
+.border-wilderness-green-300 { border-color: var(--wilderness-green-300); }
+.border-wilderness-green-400 { border-color: var(--wilderness-green-400); }
+.border-wilderness-green-500 { border-color: var(--wilderness-green-500); }
+.border-wilderness-green-600 { border-color: var(--wilderness-green-600); }
+.border-wilderness-green-700 { border-color: var(--wilderness-green-700); }
+.border-wilderness-green-800 { border-color: var(--wilderness-green-800); }
+.border-wilderness-green-900 { border-color: var(--wilderness-green-900); }
+
+.border-wilderness-sand-50 { border-color: var(--wilderness-sand-50); }
+.border-wilderness-sand-100 { border-color: var(--wilderness-sand-100); }
+.border-wilderness-sand-200 { border-color: var(--wilderness-sand-200); }
+.border-wilderness-sand-300 { border-color: var(--wilderness-sand-300); }
+.border-wilderness-sand-400 { border-color: var(--wilderness-sand-400); }
+.border-wilderness-sand-500 { border-color: var(--wilderness-sand-500); }
+.border-wilderness-sand-600 { border-color: var(--wilderness-sand-600); }
+.border-wilderness-sand-700 { border-color: var(--wilderness-sand-700); }
+.border-wilderness-sand-800 { border-color: var(--wilderness-sand-800); }
+.border-wilderness-sand-900 { border-color: var(--wilderness-sand-900); }
+
+.border-wilderness-charcoal-50 { border-color: var(--wilderness-charcoal-50); }
+.border-wilderness-charcoal-100 { border-color: var(--wilderness-charcoal-100); }
+.border-wilderness-charcoal-200 { border-color: var(--wilderness-charcoal-200); }
+.border-wilderness-charcoal-300 { border-color: var(--wilderness-charcoal-300); }
+.border-wilderness-charcoal-400 { border-color: var(--wilderness-charcoal-400); }
+.border-wilderness-charcoal-500 { border-color: var(--wilderness-charcoal-500); }
+.border-wilderness-charcoal-600 { border-color: var(--wilderness-charcoal-600); }
+.border-wilderness-charcoal-700 { border-color: var(--wilderness-charcoal-700); }
+.border-wilderness-charcoal-800 { border-color: var(--wilderness-charcoal-800); }
+.border-wilderness-charcoal-900 { border-color: var(--wilderness-charcoal-900); }
+
+.border-wilderness-cream-50 { border-color: var(--wilderness-cream-50); }
+.border-wilderness-cream-100 { border-color: var(--wilderness-cream-100); }
+.border-wilderness-cream-200 { border-color: var(--wilderness-cream-200); }
+.border-wilderness-cream-300 { border-color: var(--wilderness-cream-300); }
+.border-wilderness-cream-400 { border-color: var(--wilderness-cream-400); }
+.border-wilderness-cream-500 { border-color: var(--wilderness-cream-500); }
+.border-wilderness-cream-600 { border-color: var(--wilderness-cream-600); }
+.border-wilderness-cream-700 { border-color: var(--wilderness-cream-700); }
+.border-wilderness-cream-800 { border-color: var(--wilderness-cream-800); }
+.border-wilderness-cream-900 { border-color: var(--wilderness-cream-900); }
+
+/* ===== FONT UTILITIES ===== */
+.font-playfair { font-family: var(--font-playfair), 'Playfair Display', Georgia, serif; }
+.font-inter { font-family: var(--font-inter), 'Inter', system-ui, sans-serif; }
+.font-jetbrains { font-family: var(--font-jetbrains), 'JetBrains Mono', monospace; }
+
+/* ===== WILDERNESS NAMIBIA DESIGN SYSTEM ===== */
+/* SANParks-Inspired Color Palette & Typography */
+
+:root {
+  /* ===== PRIMARY COLORS - Nature Greens (SANParks Inspired) ===== */
+  --color-primary-50: #f0f7e8;
+  --color-primary-100: #ddecc4;
+  --color-primary-200: #c7e09c;
+  --color-primary-300: #b0d374;
+  --color-primary-400: #9cc856;
+  --color-primary-500: #7ba05b;
+  --color-primary-600: #4a7c23;
+  --color-primary-700: #2d5016;
+  --color-primary-800: #1e3b0f;
+  --color-primary-900: #0f1d08;
+  
+  /* ===== SECONDARY COLORS - Desert & Safari ===== */
+  --color-secondary-50: #fdf6f0;
+  --color-secondary-100: #f7e6d3;
+  --color-secondary-200: #f0d5b5;
+  --color-secondary-300: #e8c497;
+  --color-secondary-400: #deb887;
+  --color-secondary-500: #cd853f;
+  --color-secondary-600: #8b4513;
+  --color-secondary-700: #723a0f;
+  --color-secondary-800: #592e0c;
+  --color-secondary-900: #401708;
+  
+  /* ===== ACCENT COLORS - Goldenrod & Sunset ===== */
+  --color-accent-50: #fffbf0;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #daa520;
+  --color-accent-600: #d97706;
+  --color-accent-700: #b45309;
+  --color-accent-800: #92400e;
+  --color-accent-900: #78350f;
+  
+  /* ===== WILDLIFE & NATURE ACCENTS ===== */
+  --color-sunset: #ff6b35;
+  --color-sky: #87ceeb;
+  --color-earth: #a0522d;
+  --color-sand: #f4e4bc;
+  
+  /* ===== STATUS COLORS ===== */
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+  
+  /* ===== SEMANTIC COLORS ===== */
+  --background: #ffffff;
+  --foreground: #111827;
+  --muted: #f3f4f6;
+  --muted-foreground: #6b7280;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --primary: #4a7c23;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f4f6;
+  --secondary-foreground: #111827;
+  --accent: #f3f4f6;
+  --accent-foreground: #111827;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --ring: #4a7c23;
+  --radius: 0.5rem;
+  
+  /* ===== TYPOGRAPHY ===== */
+  --font-primary: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-heading: var(--font-playfair), 'Playfair Display', Georgia, serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', monospace;
+}
+
+.dark {
+  --background: #111827;
+  --foreground: #f9fafb;
+  --muted: #374151;
+  --muted-foreground: #9ca3af;
+  --popover: #111827;
+  --popover-foreground: #f9fafb;
+  --card: #111827;
+  --card-foreground: #f9fafb;
+  --border: #374151;
+  --input: #374151;
+  --primary: #7ba05b;
+  --primary-foreground: #111827;
+  --secondary: #374151;
+  --secondary-foreground: #f9fafb;
+  --accent: #374151;
+  --accent-foreground: #f9fafb;
+  --destructive: #991b1b;
+  --destructive-foreground: #f9fafb;
+  --ring: #7ba05b;
+}
+
+/* ===== BASE STYLES ===== */
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== TYPOGRAPHY UTILITIES ===== */
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* ===== WILDERNESS-SPECIFIC COMPONENT STYLES ===== */
+.wilderness-hero {
+  background: linear-gradient(135deg, var(--color-primary-700) 0%, var(--color-secondary-600) 100%);
+}
+
+.wilderness-gradient {
+  background: linear-gradient(to right, var(--color-accent-400), var(--color-sunset), var(--color-secondary-500));
+}
+
+.wilderness-text-gradient {
+  background: linear-gradient(135deg, var(--color-primary-600), var(--color-accent-600));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.wilderness-card {
+  background-color: var(--card);
+  color: var(--card-foreground);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -1px rgb(0 0 0 / 0.06);
+  transition: box-shadow 0.3s ease;
+}
+
+.wilderness-card:hover {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+}
+
+.wilderness-button {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.wilderness-button:hover {
+  background-color: color-mix(in srgb, var(--primary) 90%, black);
+}
+
+.wilderness-button-secondary {
+  background-color: var(--secondary);
+  color: var(--secondary-foreground);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.wilderness-button-secondary:hover {
+  background-color: color-mix(in srgb, var(--secondary) 90%, black);
+}
+
+.wilderness-input {
+  border: 1px solid var(--input);
+  background-color: var(--background);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+}
+
+.wilderness-input:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+/* ===== CAMP SPECIFIC STYLES ===== */
+.camp-hero-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.camp-hero-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.4) 100%);
+  pointer-events: none;
+}
+
+.camp-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.camp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 10px 10px -5px rgb(0 0 0 / 0.04);
+}
+
+/* ===== SELECTION STYLES ===== */
+::selection {
+  background-color: color-mix(in srgb, var(--primary) 20%, transparent);
+  color: var(--foreground);
+}
+
+/* ===== SCROLLBAR STYLES ===== */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) var(--muted);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background-color: var(--muted);
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--primary) 60%, transparent);
+  border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background-color: var(--primary);
+}
+
+/* ===== FOCUS STYLES ===== */
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* ===== RESPONSIVE TYPOGRAPHY ===== */
+.responsive-text {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.responsive-heading {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+/* ===== CONTAINER UTILITIES ===== */
+.wilderness-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .wilderness-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .wilderness-container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* ===== WILDERNESS CTA UTILITY ===== */
+.wilderness-cta {
+  background-color: var(--wilderness-green-600);
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.wilderness-cta:hover {
+  background-color: var(--wilderness-green-700);
+}
+
+/* ===== ANIMATION UTILITIES ===== */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.slide-in-up {
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
